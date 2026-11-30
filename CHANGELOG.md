@@ -1,3 +1,9 @@
+## [2.11.0](https://github.com/0-BlackSpectrum-0/channel-blacklist-patch/compare/v2.10.0...v2.11.0) (2026-11-30)
+
+### ✨ New Features
+
+* Sync upstream v2.5.0-dev.7 (YouTube 21.47.483) and add the Watched marker ([e3de5a8](https://github.com/0-BlackSpectrum-0/channel-blacklist-patch/commit/e3de5a8c4dace67feac6e2c5360e1f7e8fa60e0e))
+
 ## [2.10.0](https://github.com/0-BlackSpectrum-0/channel-blacklist-patch/compare/v2.9.0...v2.10.0) (2026-11-29)
 
 ### ✨ New Features
