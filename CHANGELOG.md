@@ -1,3 +1,9 @@
+## [2.11.1](https://github.com/0-BlackSpectrum-0/channel-blacklist-patch/compare/v2.11.0...v2.11.1) (2026-12-01)
+
+### 🐛 Bug Fixes
+
+* Apply the Watch later feed card layout to the cards YouTube sends and remove the three dot button ([320404e](https://github.com/0-BlackSpectrum-0/channel-blacklist-patch/commit/320404ee897060c54b2eff69432e727cf1736fda))
+
 ## [2.11.0](https://github.com/0-BlackSpectrum-0/channel-blacklist-patch/compare/v2.10.0...v2.11.0) (2026-11-30)
 
 ### ✨ New Features
