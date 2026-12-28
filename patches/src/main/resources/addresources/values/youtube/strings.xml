@@ -1355,7 +1355,7 @@ Changes include:
     <string name="morphe_feed_card_layout_entry_3">Cards with like, comment and save buttons</string>
     <string name="morphe_feed_card_layout_entry_4">Cards with avatar glow</string>
     <string name="morphe_feed_card_layout_entry_5">Cards with like, comment and save buttons and avatar glow</string>
-    <string name="morphe_feed_card_layout_entry_counts">Cards with like and dislike counts, comment and save to Watch later buttons</string>
+    <string name="morphe_feed_card_layout_entry_counts">Cards with comment and save buttons</string>
 
     <!-- layout.feedrefresh.disableAutoFeedRefreshPatch -->
     <string name="morphe_disable_auto_feed_refresh_title">Disable auto feed refresh</string>
@@ -1802,6 +1802,10 @@ Tap the 3-dot menu on any video and select 'Add channel to blacklist' to add cha
     <string name="morphe_date_search_before">Before: %s</string>
     <string name="morphe_date_search_any">Any</string>
     <string name="morphe_date_search_empty">Enter something to search</string>
+    <string name="morphe_feed_long_press_save_playlist_title">Tap and hold to save to playlist</string>
+    <string name="morphe_feed_long_press_save_playlist_summary">Tapping and holding a feed video opens Save to playlist, in place of the video menu</string>
+    <string name="morphe_shorts_channel_badge_title">Channel on Shorts thumbnails</string>
+    <string name="morphe_shorts_channel_badge_summary">Shows the icon and name of the channel on the thumbnails of Shorts</string>
     <string name="morphe_channel_blacklist_channel_added">Channel added to blacklist</string>
     <string name="morphe_channel_blacklist_channel_removed">Channel removed from blacklist</string>
     <string name="morphe_channel_blacklist_channel_not_found">Could not identify channel</string>
@@ -2304,6 +2308,9 @@ To show the \'Audio Track\' menu, change \'Spoof video streams\' to any client e
     <string name="morphe_ryd_feed_likes_entry_count">Like count</string>
     <string name="morphe_ryd_feed_likes_entry_percentage">Like percentage</string>
     <string name="morphe_ryd_feed_likes_entry_both">Like count and percentage</string>
+    <string name="morphe_ryd_feed_likes_entry_like_dislike">Like and dislike count</string>
+    <string name="morphe_ryd_feed_counts_opacity_title">Feed thumbnail likes opacity</string>
+    <string name="morphe_ryd_feed_counts_opacity_summary">Opacity of the background behind the counts on thumbnails</string>
     <!-- Title of the dislike count row, added below the 'Likes' row of the 'Video details' section of the video description. -->
     <string name="morphe_ryd_video_details_dislikes">Dislikes</string>
 

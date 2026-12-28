@@ -1983,7 +1983,8 @@ public final class FeedViewCountPatch {
             }
             View host = hostRef.get();
             drawn = getDrawn(host);
-            backgroundPaint.setAlpha(Color.alpha(BACKGROUND_COLOR) * alpha / 255);
+            backgroundPaint.setAlpha((joined ? FeedEngagementCountsPatch.BACKGROUND_ALPHA
+                    : Color.alpha(BACKGROUND_COLOR)) * alpha / 255);
             textPaint.setAlpha(alpha);
             iconPaint.setAlpha(alpha);
 

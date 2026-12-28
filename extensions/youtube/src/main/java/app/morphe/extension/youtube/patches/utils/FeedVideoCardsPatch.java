@@ -54,6 +54,8 @@ import app.morphe.extension.youtube.patches.FeedEngagementCountsPatch;
 import app.morphe.extension.youtube.patches.FeedThumbnailScrubPatch;
 import app.morphe.extension.youtube.patches.FeedVideoActionsPatch;
 import app.morphe.extension.youtube.patches.FeedViewCountPatch;
+import app.morphe.extension.youtube.patches.FeedCardTopCorners;
+import app.morphe.extension.youtube.patches.ShortsChannelBadge;
 import app.morphe.extension.youtube.patches.HiddenCardRows;
 import app.morphe.extension.youtube.patches.WatchedMarkerPatch;
 import app.morphe.extension.youtube.patches.GlassThumbnailBadgesPatch;
@@ -94,6 +96,9 @@ public final class FeedVideoCardsPatch {
             || PostImageDownloadPatch.ENABLED
             || PostTranslatePatch.ENABLED
             || HiddenCardRows.ENABLED
+            || FeedVideoActionsPatch.LONG_PRESS_SAVE
+            || FeedCardTopCorners.ENABLED
+            || ShortsChannelBadge.ENABLED
             || GlassThumbnailBadgesPatch.ENABLED;
 
     /**
@@ -112,6 +117,9 @@ public final class FeedVideoCardsPatch {
             || FeedVideoActionsPatch.QUEUE_BUTTON_ENABLED
             // The glass is not drawn on a card that plays its video in the feed.
             || HiddenCardRows.ENABLED
+            || FeedVideoActionsPatch.LONG_PRESS_SAVE
+            || FeedCardTopCorners.ENABLED
+            || ShortsChannelBadge.ENABLED
             || GlassThumbnailBadgesPatch.ENABLED);
 
     public static final float THUMBNAIL_RATIO = 9f / 16f;
@@ -2305,6 +2313,8 @@ public final class FeedVideoCardsPatch {
                     FeedViewCountPatch.onCardLaidOut(root, rootVideoId, null);
                 }
                 FeedVideoActionsPatch.onCardLaidOut(root, fullWidthCardVideoId, true);
+                FeedCardTopCorners.onCardLaidOut(root, enteringVideoId != null ? enteringVideoId : videoId,
+                        cards.isEmpty() && fullWidthCard && !hasHorizontalList(root));
                 // After the badges of the other features, so a cover is drawn above them.
                 HiddenCardRows.onCardLaidOut(root,
                         enteringVideoId != null && cards.isEmpty() ? enteringVideoId : cardVideoId,

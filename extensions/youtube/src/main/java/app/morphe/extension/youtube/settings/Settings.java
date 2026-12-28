@@ -412,6 +412,8 @@ public class Settings extends SharedYouTubeSettings {
     public static final StringSetting HIDDEN_VIDEOS = new StringSetting("morphe_hidden_videos", "", parent(HIDE_VIDEO));
     public static final BooleanSetting HIDDEN_CARD_ROWS_IN_SEARCH = new BooleanSetting("morphe_hidden_card_rows_in_search", TRUE, true);
     public static final BooleanSetting DATE_SEARCH = new BooleanSetting("morphe_date_search", TRUE, true);
+    public static final BooleanSetting FEED_LONG_PRESS_SAVE_PLAYLIST = new BooleanSetting("morphe_feed_long_press_save_playlist", TRUE, true);
+    public static final BooleanSetting SHORTS_CHANNEL_BADGE = new BooleanSetting("morphe_shorts_channel_badge", TRUE, true);
     public static final LongSetting CHANNEL_BLACKLIST_HIDE_COUNT_HOME = new LongSetting("morphe_channel_blacklist_hide_count_home", 0L);
     public static final LongSetting CHANNEL_BLACKLIST_HIDE_COUNT_SUBSCRIPTIONS = new LongSetting("morphe_channel_blacklist_hide_count_subscriptions", 0L);
     public static final LongSetting CHANNEL_BLACKLIST_HIDE_COUNT_SEARCH = new LongSetting("morphe_channel_blacklist_hide_count_search", 0L);
@@ -1100,6 +1102,7 @@ public class Settings extends SharedYouTubeSettings {
     // ReturnYoutubeDislike settings are declared in SharedYouTubeSettings, since they are shared with YouTube Music.
     public static final EnumSetting<FeedLikes> RYD_FEED_LIKES = new EnumSetting<>("morphe_ryd_feed_likes", FeedLikes.OFF, true, parent(RYD_ENABLED));
     public static final EnumSetting<FeedCountsPosition> RYD_FEED_COUNTS_POSITION = new EnumSetting<>("morphe_ryd_feed_counts_position", FeedCountsPosition.NEXT_TO_VIEW_COUNT, true, parentsAll(parent(RYD_ENABLED), parentNot(RYD_FEED_LIKES, FeedLikes.OFF)));
+    public static final IntegerSetting RYD_FEED_COUNTS_OPACITY = new IntegerSetting("morphe_ryd_feed_counts_opacity", 65, true, parentsAll(parent(RYD_ENABLED), parentNot(RYD_FEED_LIKES, FeedLikes.OFF)));
 
     // Seekbar
     public static final BooleanSetting DISABLE_PRECISE_SEEKING_GESTURE = new BooleanSetting("morphe_disable_precise_seeking_gesture", FALSE);
@@ -2025,6 +2028,8 @@ public class Settings extends SharedYouTubeSettings {
                 50, 100, 5, "%"));
         SeekBarPreference.register(new SeekBarConfig(NAVIGATION_BAR_GLASS_BUTTON_SPACING,
                 8, 96, 4, "dp"));
+        SeekBarPreference.register(new SeekBarConfig(RYD_FEED_COUNTS_OPACITY,
+                0, 100, 5, "%"));
         SeekBarPreference.register(new SeekBarConfig(PLAYER_OVERLAY_OPACITY,
                 0, 100, 1, "%"));
         SeekBarPreference.register(new SeekBarConfig(PLAYER_CONTROL_BUTTONS_BACKGROUND_OPACITY,
